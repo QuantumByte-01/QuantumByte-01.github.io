@@ -104,9 +104,9 @@
     <section class="section section-compact" aria-labelledby="interests-heading">
       <h2 id="interests-heading">Research Interests</h2>
       <p class="interests-text">
-        Reinforcement learning &amp; LLM/VLM post-training &middot; simulator-grounded physical &amp; multimodal reasoning &middot;
-        compute-efficient model exploration &amp; inference-time search &middot; reliable, risk-controlled agentic systems &middot;
-        scientific &amp; engineering AI.
+        Reinforcement learning &amp; LLM/VLM post-training &middot; strategic reasoning &amp; multi-agent learning &middot;
+        adaptive neural architectures &amp; learned memory &middot; compute-efficient reasoning &amp; inference-time search &middot;
+        physics-grounded multimodal learning &middot; reliable agentic systems &middot; scientific &amp; engineering AI.
       </p>
     </section>
 
@@ -144,6 +144,8 @@
     <!-- Publications & Manuscripts -->
     <section id="publications" class="section" aria-labelledby="publications-heading">
       <h2 id="publications-heading">Publications &amp; Manuscripts</h2>
+
+      <h3 class="sub-heading pub-group-heading">Published &amp; Accepted</h3>
 
       <article class="pub-item">
         <div class="pub-meta">
@@ -191,13 +193,13 @@
         <h3 class="pub-title">
           Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models
         </h3>
-        <p class="pub-authors"><strong>Swastik R</strong> et al.</p>
+        <p class="pub-authors"><strong>Swastik R</strong>, Natesha B V</p>
         <p class="pub-summary">
           Generated 14.6K synthetic scenes across 8 physical task families using MuJoCo and PhiFlow to adapt Qwen3-VL via SFT + GRPO with LoRA without human annotation, raising PhysBench accuracy from 40.71% to 47.64% (+6.93 pp overall, +20.04 pp on Scene). Journal extension in progress.
         </p>
         <div class="pub-actions">
           <a href="https://github.com/QuantumByte-01/PhysSim-VLM" target="_blank" rel="noopener">Code</a>
-          <a href="https://huggingface.co/Swastikr" target="_blank" rel="noopener">Datasets</a>
+          <a href="https://huggingface.co/datasets/Swastikr/PhysSim-VLM-Dataset" target="_blank" rel="noopener">Dataset</a>
           <button type="button" class="toggle-btn" data-target="bib-physsim2026" aria-expanded="false">BibTeX</button>
         </div>
         <div id="bib-physsim2026" class="drawer" hidden>
@@ -207,14 +209,32 @@
           </div>
           <pre id="bib-physsim2026-code"><code>@inproceedings{r-2026-synthetic-physics,
   title     = {Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models},
-  author    = {R, Swastik},
+  author    = {R, Swastik and Natesha, B V},
   booktitle = {ICML 2026 Workshop on AI for Physics (AI4Physics)},
   year      = {2026}
 }</code></pre>
         </div>
       </article>
 
-      <article class="pub-item">
+      <h3 class="sub-heading pub-group-heading">Under Review</h3>
+
+      <article class="pub-item pub-item-first">
+        <div class="pub-meta">
+          <span class="venue-tag">Under Review</span>
+          <span class="pub-role">First Author &middot; Lead Contributor</span>
+        </div>
+        <h3 class="pub-title">
+          Portable Nested Latent Memory and Rate-Distortion Allocation for Ultra-Low-Byte Streaming Video
+        </h3>
+        <p class="pub-authors"><strong>Swastik R</strong> et al.</p>
+        <p class="pub-summary">
+          Query-agnostic, bounded-memory streaming video architecture pairing a frozen 2B codec with frozen 4B/8B VLM readers. Maintains a 48 KiB latent state with 45.6&ndash;50.8 ms query latency up to 131K tokens (39.4&times; faster than a 32K-token window).
+        </p>
+      </article>
+
+      <h3 class="sub-heading pub-group-heading">Manuscripts in Preparation</h3>
+
+      <article class="pub-item pub-item-first">
         <div class="pub-meta">
           <span class="venue-tag venue-tag-muted">In Preparation</span>
           <span class="pub-role">Sole Author</span>
@@ -229,6 +249,32 @@
         <div class="pub-actions">
           <a href="https://github.com/QuantumByte-01/stopwatch" target="_blank" rel="noopener">Code</a>
         </div>
+      </article>
+
+      <article class="pub-item">
+        <div class="pub-meta">
+          <span class="venue-tag venue-tag-muted">In Preparation</span>
+          <span class="pub-role">RL &amp; Strategic Reasoning</span>
+        </div>
+        <h3 class="pub-title">
+          Learning Strategic Reasoning in Language Models through Multi-Agent Interaction and Reinforcement Learning
+        </h3>
+        <p class="pub-summary">
+          Post-training language models for strategic reasoning under incomplete information and hidden objectives via multi-turn interaction, opponent modelling, belief updates, and outcome-driven reinforcement learning.
+        </p>
+      </article>
+
+      <article class="pub-item">
+        <div class="pub-meta">
+          <span class="venue-tag venue-tag-muted">In Preparation</span>
+          <span class="pub-role">Efficient Post-Training &amp; ML Systems</span>
+        </div>
+        <h3 class="pub-title">
+          Optima: Automatic Memory-Bounded Forward+Backward Optimization for Custom PyTorch Post-Training Objectives
+        </h3>
+        <p class="pub-summary">
+          Verifier-driven framework discovering memory-efficient forward and backward execution strategies for custom PyTorch post-training objectives via transferable strategy memory, adaptive search, and numerical correctness verification under explicit memory budgets.
+        </p>
       </article>
     </section>
 

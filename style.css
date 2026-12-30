@@ -310,12 +310,22 @@ a:hover {
 }
 
 /* Publications */
+.pub-group-heading {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.pub-group-heading:first-of-type {
+  margin-top: 0;
+}
+
 .pub-item {
   padding: 1.15rem 0;
   border-top: 1px solid var(--border);
 }
 
-.pub-item:first-of-type {
+.pub-item:first-of-type,
+.pub-item-first {
   padding-top: 0;
   border-top: none;
 }
